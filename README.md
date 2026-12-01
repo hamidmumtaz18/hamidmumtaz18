@@ -172,14 +172,6 @@ My goal is clear: grow into a skilled software engineer and create innovative pr
 
 <br/>
 
-My contribution plan for staying consistent:
-
-- [ ] **Daily:** at least one meaningful commit (even a small fix or note counts)
-- [ ] **Weekly:** finish and push one small feature, or solve a few DSA problems and save them in a repo
-- [ ] **Monthly:** ship one complete Flutter mini-app with a proper README and screenshots
-- [ ] **Monthly:** open one issue or pull request on someone else's open-source project
-- [ ] **Semester:** keep university work (C++ lab programs, compiler/NFA-DFA work) organized in public repos
-- [ ] **Always:** write clear commit messages and keep projects documented
 
 <div align="center">
 <img src="assets/divider.svg" alt="" width="100%" />
