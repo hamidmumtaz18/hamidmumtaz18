@@ -1,3 +1,4 @@
+
 <!--
   Before committing:
     1. Repo name must be exactly: hamidmumtaz18   (Settings -> Repository name) and the repo must be Public
@@ -21,6 +22,10 @@
 <img src="https://img.shields.io/badge/DSA-Learner-FF1E1E?style=for-the-badge&labelColor=0D0D0D" alt="DSA Learner" />
 <img src="https://img.shields.io/badge/AI-Enthusiast-FF1E1E?style=for-the-badge&labelColor=0D0D0D" alt="AI Enthusiast" />
 
+</div>
+
+<div align="center">
+<img src="assets/cursors.svg" alt="Animated portfolio cursors" width="100%" />
 </div>
 
 <div align="center">
@@ -55,6 +60,10 @@ My goal is clear: grow into a skilled software engineer and create innovative pr
   </tr>
 </table>
 
+</div>
+
+<div align="center">
+<img src="assets/build.svg" alt="Work that ships" width="100%" />
 </div>
 
 <div align="center">
