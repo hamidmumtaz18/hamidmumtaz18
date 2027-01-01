@@ -1,15 +1,14 @@
-
 <!--
   Before committing:
     1. Repo name must be exactly: hamidmumtaz18   (Settings -> Repository name) and the repo must be Public
-    2. Upload the "assets" folder (divider.svg, tech-stack.svg, snake-grid.svg, 100-days.svg) into the repo root
+    2. Upload the "assets" folder (name.svg, divider.svg, tech-stack.svg, build.svg, snake-grid.svg, 100-days.svg) into the repo
     3. Replace YOUR_LINKEDIN_USERNAME
     4. Update the "Day X / 100" progress in assets/100-days.svg as you go
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:2B0000,100:FF1E1E&height=260&section=header&text=Hamid%20Mumtaz&fontSize=58&fontColor=FFFFFF&stroke=FF1E1E&strokeWidth=1&fontAlignY=36&animation=twinkling&desc=BSCS%20Student%20%C2%B7%20Aspiring%20Software%20Developer&descSize=18&descColor=FF9C9C&descAlignY=58" alt="Hamid Mumtaz banner" width="100%" />
+<img src="assets/name.svg" alt="Hamid Mumtaz" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=FF1E1E&center=true&vCenter=true&repeat=true&width=640&height=50&lines=Computer+Science+Student;Aspiring+Software+Engineer;Flutter+App+Developer;AI+%26+Technology+Enthusiast;Future+Software+Engineer" alt="Typing headline" />
@@ -22,10 +21,6 @@
 <img src="https://img.shields.io/badge/DSA-Learner-FF1E1E?style=for-the-badge&labelColor=0D0D0D" alt="DSA Learner" />
 <img src="https://img.shields.io/badge/AI-Enthusiast-FF1E1E?style=for-the-badge&labelColor=0D0D0D" alt="AI Enthusiast" />
 
-</div>
-
-<div align="center">
-<img src="assets/cursors.svg" alt="Animated portfolio cursors" width="100%" />
 </div>
 
 <div align="center">
@@ -113,7 +108,7 @@ My goal is clear: grow into a skilled software engineer and create innovative pr
 <!-- Daily streak -->
 <img src="https://streak-stats.demolab.com/?user=hamidmumtaz18&hide_border=false&border_radius=12&background=0D0D0D&border=5A0F0F&stroke=5A0F0F&ring=FF1E1E&fire=FF1E1E&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF1E1E&sideLabels=B08A8A&dates=B08A8A" alt="GitHub daily streak" />
 
-<!-- NEW: Weekly streak (counts weeks in a row with at least one contribution) -->
+<!-- Weekly streak -->
 <img src="https://streak-stats.demolab.com/?user=hamidmumtaz18&mode=weekly&hide_border=false&border_radius=12&background=0D0D0D&border=5A0F0F&stroke=5A0F0F&ring=FF5C5C&fire=FF5C5C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF5C5C&sideLabels=B08A8A&dates=B08A8A" alt="GitHub weekly streak" />
 
 </div>
@@ -161,6 +156,9 @@ My goal is clear: grow into a skilled software engineer and create innovative pr
 
 <a href="https://github.com/hamidmumtaz18">
   <img src="https://img.shields.io/badge/GitHub-hamidmumtaz18-0D0D0D?style=for-the-badge&logo=github&logoColor=FF1E1E&labelColor=000000" alt="GitHub" />
+</a>
+<a href="https://www.instagram.com/rajahamid_18">
+  <img src="https://img.shields.io/badge/Instagram-%40rajahamid__18-0D0D0D?style=for-the-badge&logo=instagram&logoColor=FF1E1E&labelColor=000000" alt="Instagram @rajahamid_18" />
 </a>
 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=FF1E1E&labelColor=000000" alt="LinkedIn" />
